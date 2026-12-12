@@ -116,7 +116,7 @@ def keep_alive():
 # ================================
 # 𝐂𝐎𝐍𝐅𝐈𝐆𝐔𝐑𝐀𝐓𝐈𝐎𝐍
 # ================================
-TOKEN = "8419138760:AAEHCSqzjwAHGT7Qp7SCgpSl7aPi2i6nyzQ"  # 𝐑𝐞𝐩𝐥𝐚𝐜𝐞 𝐰𝐢𝐭𝐡 𝐲𝐨𝐮𝐫 𝐚𝐜𝐭𝐮𝐚𝐥 𝐭𝐨𝐤𝐞𝐧
+TOKEN = "8742420136:AAHTd--yN4S8jStPhafYjvtGX8kOO1YFyTQ"  # 𝐑𝐞𝐩𝐥𝐚𝐜𝐞 𝐰𝐢𝐭𝐡 𝐲𝐨𝐮𝐫 𝐚𝐜𝐭𝐮𝐚𝐥 𝐭𝐨𝐤𝐞𝐧
 OWNER_ID = 8848159805
 ADMIN_ID = 8231927184
 YOUR_USERNAME = '@wannabimine'
